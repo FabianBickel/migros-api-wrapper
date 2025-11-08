@@ -1,0 +1,947 @@
+[
+  {
+    "uid": 100052687,
+    "migrosId": "265323301000",
+    "name": "Trauben Red Globe",
+    "brand": "Migros Fresca",
+    "title": "Migros Fresca · Trauben Red Globe",
+    "description": "Migros Fresca Trauben Red Globe ",
+    "productRange": "STANDARD",
+    "productAvailability": "INSTORE_ONLY",
+    "gtins": [
+      "2185065000009",
+      "353939",
+      "7617027735544"
+    ],
+    "images": [
+      {
+        "cdn": "rokka",
+        "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/f41a21ea4dfeb126c87854858ecb1bcc9295559e/trauben-red-globe.jpg"
+      }
+    ],
+    "imageTransparent": {
+      "cdn": "rokka",
+      "url": "https://image.migros.ch/d/{stack}/f41a21ea4dfeb126c87854858ecb1bcc9295559e/trauben-red-globe.png"
+    },
+    "breadcrumb": [
+      {
+        "id": "7494732",
+        "name": "Früchte & Gemüse",
+        "slugs": [
+          "fruchte-gemuse"
+        ]
+      },
+      {
+        "id": "7494756",
+        "name": "Früchte",
+        "slugs": [
+          "fruchte-gemuse",
+          "fruchte"
+        ]
+      },
+      {
+        "id": "7494896",
+        "name": "Trauben",
+        "slugs": [
+          "fruchte-gemuse",
+          "fruchte",
+          "trauben"
+        ]
+      }
+    ],
+    "productUrls": "https://www.migros.ch/de/product/265323301000",
+    "isMgbCompatible": true,
+    "isConsignmentProduct": false,
+    "offer": {
+      "price": {
+        "displayUnitPrice": true,
+        "advertisedDisplayValue": "2.75",
+        "effectiveDisplayValue": "2.75",
+        "multiplier": 1,
+        "effectiveValue": 2.75,
+        "advertisedValue": 2.75,
+        "unitPrice": {
+          "value": 0.28,
+          "unit": "100g"
+        }
+      },
+      "quantity": "1 kg",
+      "quantityPrice": "0.28/100g",
+      "isVariableWeight": false,
+      "channel": {
+        "offerType": "OFFLINE",
+        "region": "national"
+      },
+      "maxOrderableQuantityV2": 96,
+      "isNewOffer": false,
+      "isNotMorningDeliverable": false,
+      "displayPrice": true,
+      "type": "STANDARD"
+    }
+  },
+  {
+    "uid": 100052847,
+    "migrosId": "265313701000",
+    "name": "Trauben Lavallée",
+    "brand": "Migros Fresca",
+    "title": "Migros Fresca · Trauben Lavallée",
+    "description": "Migros Fresca Trauben Lavallée ",
+    "productRange": "STANDARD",
+    "productAvailability": "INSTORE_ONLY",
+    "gtins": [
+      "2123647000009",
+      "353878",
+      "7617027547383"
+    ],
+    "images": [
+      {
+        "cdn": "rokka",
+        "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/7b698ce215c2fb3e9cec156f851acfd4a628552a/trauben-lavallee.jpg"
+      }
+    ],
+    "imageTransparent": {
+      "cdn": "rokka",
+      "url": "https://image.migros.ch/d/{stack}/7b698ce215c2fb3e9cec156f851acfd4a628552a/trauben-lavallee.png"
+    },
+    "breadcrumb": [
+      {
+        "id": "7494732",
+        "name": "Früchte & Gemüse",
+        "slugs": [
+          "fruchte-gemuse"
+        ]
+      },
+      {
+        "id": "7494756",
+        "name": "Früchte",
+        "slugs": [
+          "fruchte-gemuse",
+          "fruchte"
+        ]
+      },
+      {
+        "id": "7494896",
+        "name": "Trauben",
+        "slugs": [
+          "fruchte-gemuse",
+          "fruchte",
+          "trauben"
+        ]
+      }
+    ],
+    "productUrls": "https://www.migros.ch/de/product/265313701000",
+    "isMgbCompatible": true,
+    "isConsignmentProduct": false,
+    "offer": {
+      "price": {
+        "displayUnitPrice": true,
+        "advertisedDisplayValue": "4.95",
+        "effectiveDisplayValue": "4.95",
+        "multiplier": 1,
+        "effectiveValue": 4.95,
+        "advertisedValue": 4.95,
+        "unitPrice": {
+          "value": 0.5,
+          "unit": "100g"
+        }
+      },
+      "quantity": "1 kg",
+      "quantityPrice": "0.50/100g",
+      "isVariableWeight": false,
+      "channel": {
+        "offerType": "OFFLINE",
+        "region": "national"
+      },
+      "maxOrderableQuantityV2": 96,
+      "isNewOffer": false,
+      "isNotMorningDeliverable": false,
+      "displayPrice": true,
+      "type": "STANDARD"
+    }
+  },
+  {
+    "uid": 100056140,
+    "migrosId": "265312701000",
+    "name": "Trauben Uva Italia",
+    "brand": "Migros Fresca",
+    "title": "Migros Fresca · Trauben Uva Italia",
+    "description": "Migros Fresca Trauben Uva Italia ",
+    "productRange": "STANDARD",
+    "productAvailability": "INSTORE_ONLY",
+    "gtins": [
+      "2123645000001",
+      "353861",
+      "7617027547321"
+    ],
+    "images": [
+      {
+        "cdn": "rokka",
+        "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/e7b9d461d50b003a5c7b379eddb8a042890b32c3/trauben-uva-italia.jpg"
+      }
+    ],
+    "imageTransparent": {
+      "cdn": "rokka",
+      "url": "https://image.migros.ch/d/{stack}/e7b9d461d50b003a5c7b379eddb8a042890b32c3/trauben-uva-italia.png"
+    },
+    "breadcrumb": [
+      {
+        "id": "7494732",
+        "name": "Früchte & Gemüse",
+        "slugs": [
+          "fruchte-gemuse"
+        ]
+      },
+      {
+        "id": "7494756",
+        "name": "Früchte",
+        "slugs": [
+          "fruchte-gemuse",
+          "fruchte"
+        ]
+      },
+      {
+        "id": "7494896",
+        "name": "Trauben",
+        "slugs": [
+          "fruchte-gemuse",
+          "fruchte",
+          "trauben"
+        ]
+      }
+    ],
+    "productUrls": "https://www.migros.ch/de/product/265312701000",
+    "isMgbCompatible": true,
+    "isConsignmentProduct": false,
+    "offer": {
+      "price": {
+        "displayUnitPrice": true,
+        "advertisedDisplayValue": "2.50",
+        "effectiveDisplayValue": "2.50",
+        "multiplier": 1,
+        "effectiveValue": 2.5,
+        "advertisedValue": 2.5,
+        "unitPrice": {
+          "value": 0.25,
+          "unit": "100g"
+        }
+      },
+      "quantity": "1 kg",
+      "quantityPrice": "0.25/100g",
+      "isVariableWeight": false,
+      "channel": {
+        "offerType": "OFFLINE",
+        "region": "national"
+      },
+      "maxOrderableQuantityV2": 96,
+      "isNewOffer": false,
+      "isNotMorningDeliverable": false,
+      "displayPrice": true,
+      "type": "STANDARD"
+    }
+  },
+  {
+    "uid": 100058023,
+    "migrosId": "265314001000",
+    "name": "Sélection Trauben Italia",
+    "brand": "Migros Sélection",
+    "title": "Migros Sélection · Sélection Trauben Italia",
+    "description": "Migros Sélection Sélection Trauben Italia ",
+    "productRange": "STANDARD",
+    "productAvailability": "INSTORE_ONLY",
+    "gtins": [
+      "2158690000003",
+      "353885",
+      "7613269579397"
+    ],
+    "images": [
+      {
+        "cdn": "rokka",
+        "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/9cbf28abc41def681788c1eb2a503a3a9c696d68/selection-trauben-italia.jpg"
+      }
+    ],
+    "imageTransparent": {
+      "cdn": "rokka",
+      "url": "https://image.migros.ch/d/{stack}/9cbf28abc41def681788c1eb2a503a3a9c696d68/selection-trauben-italia.png"
+    },
+    "breadcrumb": [
+      {
+        "id": "7494732",
+        "name": "Früchte & Gemüse",
+        "slugs": [
+          "fruchte-gemuse"
+        ]
+      },
+      {
+        "id": "7494756",
+        "name": "Früchte",
+        "slugs": [
+          "fruchte-gemuse",
+          "fruchte"
+        ]
+      },
+      {
+        "id": "7494896",
+        "name": "Trauben",
+        "slugs": [
+          "fruchte-gemuse",
+          "fruchte",
+          "trauben"
+        ]
+      }
+    ],
+    "productUrls": "https://www.migros.ch/de/product/265314001000",
+    "isMgbCompatible": true,
+    "isConsignmentProduct": false,
+    "offer": {
+      "price": {
+        "displayUnitPrice": true,
+        "advertisedDisplayValue": "5.50",
+        "effectiveDisplayValue": "5.50",
+        "multiplier": 1,
+        "effectiveValue": 5.5,
+        "advertisedValue": 5.5,
+        "unitPrice": {
+          "value": 0.55,
+          "unit": "100g"
+        }
+      },
+      "quantity": "1 kg",
+      "quantityPrice": "0.55/100g",
+      "isVariableWeight": false,
+      "channel": {
+        "offerType": "OFFLINE",
+        "region": "national"
+      },
+      "maxOrderableQuantityV2": 96,
+      "isNewOffer": false,
+      "isNotMorningDeliverable": false,
+      "displayPrice": true,
+      "type": "STANDARD"
+    }
+  },
+  {
+    "uid": 100058029,
+    "migrosId": "265382401000",
+    "name": "Migros Bio Trauben Uva Italia",
+    "brand": "Migros Bio",
+    "title": "Migros Bio · Migros Bio Trauben Uva Italia",
+    "description": "Migros Bio Migros Bio Trauben Uva Italia ",
+    "productRange": "STANDARD",
+    "productAvailability": "INSTORE_ONLY",
+    "gtins": [
+      "2164846000001",
+      "354011",
+      "7613404166208"
+    ],
+    "images": [
+      {
+        "cdn": "rokka",
+        "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/3f310495b9453d52ddcefbb5763f9d1ea647c102/migros-bio-trauben-uva-italia.jpg"
+      }
+    ],
+    "imageTransparent": {
+      "cdn": "rokka",
+      "url": "https://image.migros.ch/d/{stack}/3f310495b9453d52ddcefbb5763f9d1ea647c102/migros-bio-trauben-uva-italia.png"
+    },
+    "breadcrumb": [
+      {
+        "id": "7494732",
+        "name": "Früchte & Gemüse",
+        "slugs": [
+          "fruchte-gemuse"
+        ]
+      },
+      {
+        "id": "7494756",
+        "name": "Früchte",
+        "slugs": [
+          "fruchte-gemuse",
+          "fruchte"
+        ]
+      },
+      {
+        "id": "7494896",
+        "name": "Trauben",
+        "slugs": [
+          "fruchte-gemuse",
+          "fruchte",
+          "trauben"
+        ]
+      }
+    ],
+    "productUrls": "https://www.migros.ch/de/product/265382401000",
+    "isMgbCompatible": true,
+    "isConsignmentProduct": false,
+    "offer": {
+      "price": {
+        "displayUnitPrice": true,
+        "advertisedDisplayValue": "5.50",
+        "effectiveDisplayValue": "5.50",
+        "multiplier": 1,
+        "effectiveValue": 5.5,
+        "advertisedValue": 5.5,
+        "unitPrice": {
+          "value": 0.55,
+          "unit": "100g"
+        }
+      },
+      "quantity": "1 kg",
+      "quantityPrice": "0.55/100g",
+      "isVariableWeight": false,
+      "channel": {
+        "offerType": "OFFLINE",
+        "region": "national"
+      },
+      "maxOrderableQuantityV2": 96,
+      "pictos": [
+        {
+          "type": "BIO",
+          "imagePath": "https://www-leshop-ch-cld-res.cloudinary.com/image/upload/{stack}/v1679483586/labels/bio",
+          "description": "Bio"
+        }
+      ],
+      "isNewOffer": false,
+      "isNotMorningDeliverable": false,
+      "displayPrice": true,
+      "type": "STANDARD"
+    }
+  },
+  {
+    "uid": 100094206,
+    "migrosId": "265314901000",
+    "name": "Extra Trauben Muscat Hamburg",
+    "brand": "Extra",
+    "title": "Extra · Extra Trauben Muscat Hamburg",
+    "description": "Extra Extra Trauben Muscat Hamburg ",
+    "productRange": "STANDARD",
+    "productAvailability": "INSTORE_ONLY",
+    "gtins": [
+      "2167662000002",
+      "353915",
+      "7613404639054"
+    ],
+    "images": [
+      {
+        "cdn": "rokka",
+        "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/a2b866f496c4ecb92b87d4cce70892ad6b2c30aa/extra-trauben-muscat-hamburg.jpg"
+      }
+    ],
+    "imageTransparent": {
+      "cdn": "rokka",
+      "url": "https://image.migros.ch/d/{stack}/a2b866f496c4ecb92b87d4cce70892ad6b2c30aa/extra-trauben-muscat-hamburg.png"
+    },
+    "breadcrumb": [
+      {
+        "id": "7494732",
+        "name": "Früchte & Gemüse",
+        "slugs": [
+          "fruchte-gemuse"
+        ]
+      },
+      {
+        "id": "7494756",
+        "name": "Früchte",
+        "slugs": [
+          "fruchte-gemuse",
+          "fruchte"
+        ]
+      },
+      {
+        "id": "7494896",
+        "name": "Trauben",
+        "slugs": [
+          "fruchte-gemuse",
+          "fruchte",
+          "trauben"
+        ]
+      }
+    ],
+    "productUrls": "https://www.migros.ch/de/product/265314901000",
+    "isMgbCompatible": true,
+    "isConsignmentProduct": false,
+    "offer": {
+      "price": {
+        "displayUnitPrice": true,
+        "advertisedDisplayValue": "6.95",
+        "effectiveDisplayValue": "6.95",
+        "multiplier": 1,
+        "effectiveValue": 6.95,
+        "advertisedValue": 6.95,
+        "unitPrice": {
+          "value": 0.7,
+          "unit": "100g"
+        }
+      },
+      "quantity": "1 kg",
+      "quantityPrice": "0.70/100g",
+      "isVariableWeight": false,
+      "channel": {
+        "offerType": "OFFLINE",
+        "region": "national"
+      },
+      "maxOrderableQuantityV2": 96,
+      "isNewOffer": false,
+      "isNotMorningDeliverable": false,
+      "displayPrice": true,
+      "type": "STANDARD"
+    }
+  },
+  {
+    "uid": 100140062,
+    "migrosId": "265327401000",
+    "name": "Extra Trauben Pizzutella",
+    "brand": "Extra",
+    "title": "Extra · Extra Trauben Pizzutella",
+    "description": "Extra Extra Trauben Pizzutella ",
+    "productRange": "STANDARD",
+    "productAvailability": "INSTORE_ONLY",
+    "gtins": [
+      "2167656000001",
+      "353960",
+      "7613404639108"
+    ],
+    "images": [
+      {
+        "cdn": "rokka",
+        "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/05ffae2ab8d6b2ccf8cf5f452dd79d165f9e6bd7/extra-trauben-pizzutella.jpg"
+      }
+    ],
+    "imageTransparent": {
+      "cdn": "rokka",
+      "url": "https://image.migros.ch/d/{stack}/05ffae2ab8d6b2ccf8cf5f452dd79d165f9e6bd7/extra-trauben-pizzutella.png"
+    },
+    "breadcrumb": [
+      {
+        "id": "7494732",
+        "name": "Früchte & Gemüse",
+        "slugs": [
+          "fruchte-gemuse"
+        ]
+      },
+      {
+        "id": "7494756",
+        "name": "Früchte",
+        "slugs": [
+          "fruchte-gemuse",
+          "fruchte"
+        ]
+      },
+      {
+        "id": "7494896",
+        "name": "Trauben",
+        "slugs": [
+          "fruchte-gemuse",
+          "fruchte",
+          "trauben"
+        ]
+      }
+    ],
+    "productUrls": "https://www.migros.ch/de/product/265327401000",
+    "isMgbCompatible": true,
+    "isConsignmentProduct": false,
+    "offer": {
+      "price": {
+        "displayUnitPrice": true,
+        "advertisedDisplayValue": "5.50",
+        "effectiveDisplayValue": "5.50",
+        "multiplier": 1,
+        "effectiveValue": 5.5,
+        "advertisedValue": 5.5,
+        "unitPrice": {
+          "value": 0.55,
+          "unit": "100g"
+        }
+      },
+      "quantity": "1 kg",
+      "quantityPrice": "0.55/100g",
+      "isVariableWeight": false,
+      "channel": {
+        "offerType": "OFFLINE",
+        "region": "national"
+      },
+      "maxOrderableQuantityV2": 96,
+      "isNewOffer": false,
+      "isNotMorningDeliverable": false,
+      "displayPrice": true,
+      "type": "STANDARD"
+    }
+  },
+  {
+    "uid": 100143801,
+    "migrosId": "265312702400",
+    "name": "Trauben Italia",
+    "brand": "Migros Fresca",
+    "title": "Migros Fresca · Trauben Italia",
+    "description": "Migros Fresca Trauben Italia ",
+    "productRange": "STANDARD",
+    "productAvailability": "INSTORE_ONLY",
+    "gtins": [
+      "7613404212592"
+    ],
+    "images": [
+      {
+        "cdn": "rokka",
+        "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/4349fde23cb30fe3c763b1163f588e2aed948c85/trauben-italia.jpg"
+      },
+      {
+        "cdn": "rokka",
+        "url": "https://image.migros.ch/d/{stack}/49298bc1241011df9c8c88753372c0f4dae1c7f4.jpg"
+      }
+    ],
+    "imageTransparent": {
+      "cdn": "rokka",
+      "url": "https://image.migros.ch/d/{stack}/4349fde23cb30fe3c763b1163f588e2aed948c85/trauben-italia.png"
+    },
+    "breadcrumb": [
+      {
+        "id": "7494732",
+        "name": "Früchte & Gemüse",
+        "slugs": [
+          "fruchte-gemuse"
+        ]
+      },
+      {
+        "id": "7494756",
+        "name": "Früchte",
+        "slugs": [
+          "fruchte-gemuse",
+          "fruchte"
+        ]
+      },
+      {
+        "id": "7494896",
+        "name": "Trauben",
+        "slugs": [
+          "fruchte-gemuse",
+          "fruchte",
+          "trauben"
+        ]
+      }
+    ],
+    "productUrls": "https://www.migros.ch/de/product/265312702400",
+    "isMgbCompatible": true,
+    "isConsignmentProduct": false,
+    "offer": {
+      "price": {
+        "displayUnitPrice": false,
+        "multiplier": 1
+      },
+      "quantity": "500g",
+      "isVariableWeight": false,
+      "channel": {
+        "offerType": "OFFLINE",
+        "region": "national"
+      },
+      "maxOrderableQuantityV2": 96,
+      "isNewOffer": false,
+      "isNotMorningDeliverable": false,
+      "displayPrice": true,
+      "type": "REGIONAL"
+    }
+  },
+  {
+    "uid": 100145598,
+    "migrosId": "265306501000",
+    "name": "Trauben Black Magic",
+    "brand": "Migros Fresca",
+    "title": "Migros Fresca · Trauben Black Magic",
+    "description": "Migros Fresca Trauben Black Magic ",
+    "productRange": "STANDARD",
+    "productAvailability": "INSTORE_ONLY",
+    "gtins": [
+      "2137983000005",
+      "353823",
+      "7617027547154"
+    ],
+    "images": [
+      {
+        "cdn": "rokka",
+        "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/b184d3ece95a0e61da7753f1a34ec69ff52c6a42/trauben-black-magic.jpg"
+      }
+    ],
+    "imageTransparent": {
+      "cdn": "rokka",
+      "url": "https://image.migros.ch/d/{stack}/b184d3ece95a0e61da7753f1a34ec69ff52c6a42/trauben-black-magic.png"
+    },
+    "breadcrumb": [
+      {
+        "id": "7494732",
+        "name": "Früchte & Gemüse",
+        "slugs": [
+          "fruchte-gemuse"
+        ]
+      },
+      {
+        "id": "7494756",
+        "name": "Früchte",
+        "slugs": [
+          "fruchte-gemuse",
+          "fruchte"
+        ]
+      },
+      {
+        "id": "7494896",
+        "name": "Trauben",
+        "slugs": [
+          "fruchte-gemuse",
+          "fruchte",
+          "trauben"
+        ]
+      }
+    ],
+    "productUrls": "https://www.migros.ch/de/product/265306501000",
+    "isMgbCompatible": true,
+    "isConsignmentProduct": false,
+    "offer": {
+      "price": {
+        "displayUnitPrice": true,
+        "advertisedDisplayValue": "5.50",
+        "effectiveDisplayValue": "5.50",
+        "multiplier": 1,
+        "effectiveValue": 5.5,
+        "advertisedValue": 5.5,
+        "unitPrice": {
+          "value": 0.55,
+          "unit": "100g"
+        }
+      },
+      "quantity": "1 kg",
+      "quantityPrice": "0.55/100g",
+      "isVariableWeight": false,
+      "channel": {
+        "offerType": "OFFLINE",
+        "region": "national"
+      },
+      "maxOrderableQuantityV2": 96,
+      "isNewOffer": false,
+      "isNotMorningDeliverable": false,
+      "displayPrice": true,
+      "type": "STANDARD"
+    }
+  },
+  {
+    "uid": 100146413,
+    "migrosId": "265311702400",
+    "name": "Trauben Chasselas de Moissac",
+    "brand": "Migros Fresca",
+    "title": "Migros Fresca · Trauben Chasselas de Moissac",
+    "description": "Migros Fresca Trauben Chasselas de Moissac ",
+    "productRange": "STANDARD",
+    "productAvailability": "INSTORE_ONLY",
+    "gtins": [
+      "7623186174674",
+      "3760028612056",
+      "7610632070789"
+    ],
+    "images": [
+      {
+        "cdn": "rokka",
+        "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/67bb8f65e0567f870890760bbfccf8a63619492c/trauben-chasselas-de-moissac.jpg"
+      },
+      {
+        "cdn": "rokka",
+        "url": "https://image.migros.ch/d/{stack}/be560aba5920f181ae6cf67687cdd3b55be5dd5f.jpg"
+      }
+    ],
+    "imageTransparent": {
+      "cdn": "rokka",
+      "url": "https://image.migros.ch/d/{stack}/67bb8f65e0567f870890760bbfccf8a63619492c/trauben-chasselas-de-moissac.png"
+    },
+    "breadcrumb": [
+      {
+        "id": "7494732",
+        "name": "Früchte & Gemüse",
+        "slugs": [
+          "fruchte-gemuse"
+        ]
+      },
+      {
+        "id": "7494756",
+        "name": "Früchte",
+        "slugs": [
+          "fruchte-gemuse",
+          "fruchte"
+        ]
+      },
+      {
+        "id": "7494896",
+        "name": "Trauben",
+        "slugs": [
+          "fruchte-gemuse",
+          "fruchte",
+          "trauben"
+        ]
+      }
+    ],
+    "productUrls": "https://www.migros.ch/de/product/265311702400",
+    "isMgbCompatible": true,
+    "isConsignmentProduct": false,
+    "offer": {
+      "price": {
+        "displayUnitPrice": false,
+        "multiplier": 1
+      },
+      "quantity": "750g",
+      "isVariableWeight": false,
+      "channel": {
+        "offerType": "OFFLINE",
+        "region": "national"
+      },
+      "maxOrderableQuantityV2": 96,
+      "isNewOffer": false,
+      "isNotMorningDeliverable": false,
+      "displayPrice": true,
+      "type": "REGIONAL"
+    }
+  },
+  {
+    "uid": 100146924,
+    "migrosId": "268119012300",
+    "name": "Ananas / Trauben geschnitten",
+    "brand": "Frisch & Handgemacht",
+    "title": "Frisch & Handgemacht · Ananas / Trauben geschnitten",
+    "description": "Frisch & Handgemacht Ananas / Trauben geschnitten ",
+    "productRange": "STANDARD",
+    "productAvailability": "INSTORE_ONLY",
+    "gtins": [
+      "7623186273728"
+    ],
+    "images": [
+      {
+        "cdn": "rokka",
+        "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/764ec6c140a383eae41fd97e5d3628cbec49fc33/ananas-trauben-geschnitten.jpg"
+      }
+    ],
+    "imageTransparent": {
+      "cdn": "rokka",
+      "url": "https://image.migros.ch/d/{stack}/764ec6c140a383eae41fd97e5d3628cbec49fc33/ananas-trauben-geschnitten.png"
+    },
+    "breadcrumb": [
+      {
+        "id": "7494732",
+        "name": "Früchte & Gemüse",
+        "slugs": [
+          "fruchte-gemuse"
+        ]
+      },
+      {
+        "id": "7494761",
+        "name": "Gebrauchsfertig",
+        "slugs": [
+          "fruchte-gemuse",
+          "gebrauchsfertig"
+        ]
+      },
+      {
+        "id": "7494919",
+        "name": "Früchte",
+        "slugs": [
+          "fruchte-gemuse",
+          "gebrauchsfertig",
+          "fruchte"
+        ]
+      }
+    ],
+    "productUrls": "https://www.migros.ch/de/product/268119012300",
+    "isMgbCompatible": true,
+    "isConsignmentProduct": false,
+    "offer": {
+      "price": {
+        "displayUnitPrice": true,
+        "advertisedDisplayValue": "4.40",
+        "effectiveDisplayValue": "4.40",
+        "multiplier": 1,
+        "effectiveValue": 4.4,
+        "advertisedValue": 4.4,
+        "unitPrice": {
+          "value": 1.47,
+          "unit": "100g"
+        }
+      },
+      "quantity": "300g",
+      "quantityPrice": "1.47/100g",
+      "isVariableWeight": false,
+      "channel": {
+        "offerType": "OFFLINE",
+        "region": "national"
+      },
+      "maxOrderableQuantityV2": 96,
+      "isNewOffer": false,
+      "isNotMorningDeliverable": false,
+      "displayPrice": true,
+      "type": "STANDARD"
+    }
+  },
+  {
+    "uid": 100182768,
+    "migrosId": "265314702500",
+    "name": "Trauben Muscat.Hamb.",
+    "brand": "Migros Fresca",
+    "title": "Migros Fresca · Trauben Muscat.Hamb.",
+    "description": "Migros Fresca Trauben Muscat.Hamb. ",
+    "productRange": "STANDARD",
+    "productAvailability": "INSTORE_ONLY",
+    "gtins": [
+      "7610632070925"
+    ],
+    "images": [
+      {
+        "cdn": "rokka",
+        "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/f429823a79a6a19a9bc35bafce6709310f708cf8/trauben-muscathamb.jpg"
+      },
+      {
+        "cdn": "rokka",
+        "url": "https://image.migros.ch/d/{stack}/6620957442dfbc6faf2bbe5483050ad107109b60.jpg"
+      }
+    ],
+    "imageTransparent": {
+      "cdn": "rokka",
+      "url": "https://image.migros.ch/d/{stack}/f429823a79a6a19a9bc35bafce6709310f708cf8/trauben-muscathamb.png"
+    },
+    "breadcrumb": [
+      {
+        "id": "7494732",
+        "name": "Früchte & Gemüse",
+        "slugs": [
+          "fruchte-gemuse"
+        ]
+      },
+      {
+        "id": "7494756",
+        "name": "Früchte",
+        "slugs": [
+          "fruchte-gemuse",
+          "fruchte"
+        ]
+      },
+      {
+        "id": "7494896",
+        "name": "Trauben",
+        "slugs": [
+          "fruchte-gemuse",
+          "fruchte",
+          "trauben"
+        ]
+      }
+    ],
+    "productUrls": "https://www.migros.ch/de/product/265314702500",
+    "isMgbCompatible": true,
+    "isConsignmentProduct": false,
+    "offer": {
+      "price": {
+        "displayUnitPrice": false,
+        "multiplier": 1
+      },
+      "isVariableWeight": false,
+      "channel": {
+        "offerType": "OFFLINE",
+        "region": "national"
+      },
+      "maxOrderableQuantityV2": 96,
+      "isNewOffer": false,
+      "isNotMorningDeliverable": false,
+      "displayPrice": true,
+      "type": "REGIONAL"
+    }
+  }
+]
